@@ -19,6 +19,24 @@
 *.tmp
 
 # =====================================================================
+# KiCAD - Backups e historial automático
+# =====================================================================
+# 
+*-backups/
+.history/
+*.bak
+*.bck
+*-save.pro
+*-save.kicad_pcb
+*-save.kicad_sch
+
+# Archivos temporales, bloqueo y caché de sesión
+*.lck
+~*.lck
+*.kicad_prl
+fp-info-cache
+
+# =====================================================================
 # Archivos del sistema y editores
 # =====================================================================
 .DS_Store
