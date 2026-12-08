@@ -420,6 +420,66 @@
           "label": "STANDARD",
           "name": "STANDARD",
           "show": false
+        },
+        {
+          "group_by": false,
+          "label": "SUPPLIER",
+          "name": "SUPPLIER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "VENDOR",
+          "name": "VENDOR",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DATASHEET_URL",
+          "name": "DATASHEET_URL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "OC_FARNELL",
+          "name": "OC_FARNELL",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "OC_NEWARK",
+          "name": "OC_NEWARK",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "COPYRIGHT",
+          "name": "COPYRIGHT",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "Sim.Type",
+          "name": "Sim.Type",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "DIGIKEY_PART_NUMBER",
+          "name": "DIGIKEY_PART_NUMBER",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "PARTREV",
+          "name": "PARTREV",
+          "show": false
+        },
+        {
+          "group_by": false,
+          "label": "MAXIMUM_PACKAGE_HEIGHT",
+          "name": "MAXIMUM_PACKAGE_HEIGHT",
+          "show": false
         }
       ],
       "filter_string": "",
@@ -470,7 +530,7 @@
         "uuid": "d61de7b7-dd24-4cac-9e84-a25294a1cf90"
       }
     ],
-    "used_designators": "U3,C19,C21-29,D7,L4-5,#PWR29-33,R17-22,L15uH1",
+    "used_designators": "FB1,F1,#PWR159-161,D14-15,C118,U31",
     "variants": []
   },
   "sheets": [
@@ -479,28 +539,104 @@
       "Buck-Converter-V1"
     ],
     [
-      "35a91688-3748-4b2b-8311-53335012e90a",
-      "Supply_Protection_Unit"
+      "030ffd04-abd1-40f5-aec1-b7802dfcbc90",
+      "+3.3V_Reference_Generator"
     ],
     [
-      "36153f0f-b2be-4c36-9e9d-db98db3da5ed",
-      "Holder_Bank_&_Filter"
+      "f23ad0ca-a77a-4759-8601-1163b7963f7c",
+      "+5V_Reference_Generator"
     ],
     [
-      "c470a931-5a1e-4657-83d6-02d6aba4ae42",
-      "+18V_Converter"
-    ],
-    [
-      "6c4cd1ce-5c64-4305-8e52-1b95bd41793c",
-      "-18V_Converter"
-    ],
-    [
-      "8f2ce547-1cb5-4bc4-b4d8-0333a918c024",
+      "25b31dcc-9eb1-43ba-8687-09eaf539a4d1",
       "+15V_Converter"
     ],
     [
-      "7100a942-eb96-4fff-909f-a16a7d227a65",
+      "f58d7710-f8f2-4130-abeb-65fe1952dbec",
+      "+18V_Converter"
+    ],
+    [
+      "0ae02289-6f2c-41db-9f9b-0e85608bce8d",
       "-15V_Converter"
+    ],
+    [
+      "cff2a62f-a234-45db-ab8a-797136d86846",
+      "-18V_Converter"
+    ],
+    [
+      "318612b9-13fb-46a5-9057-12c721fb105d",
+      "5V_Regulator"
+    ],
+    [
+      "7e5a5a6e-95f1-4205-be7b-fda7f89ce4f4",
+      "12V_Regulator"
+    ],
+    [
+      "9c066b62-3e6b-418f-b893-d0febcf99e3b",
+      "Holder_Bank_&_Filter"
+    ],
+    [
+      "3c70c3e0-744b-49c6-b0fd-5e2408f04347",
+      "Supply_Protection_Unit"
+    ],
+    [
+      "03f26120-ba90-47f2-927d-9f9a06494d90",
+      "Power_Supplies"
+    ],
+    [
+      "f3bcdcd4-6d42-4f6c-b98f-6d6dc39f623a",
+      "Error_Amplifier"
+    ],
+    [
+      "ec9421d9-c2f1-41e6-ac36-b771c08a2839",
+      "Sequential_Boot"
+    ],
+    [
+      "518f2e50-bc47-48ea-99d6-a4d7d069e92b",
+      "PID_Integrator"
+    ],
+    [
+      "d13a9c18-d142-47a6-85e3-6b15fd5261cb",
+      "PID_Derivator"
+    ],
+    [
+      "3dbd1c0a-29b5-462b-92be-3b353890ae72",
+      "PID_Proportional"
+    ],
+    [
+      "7f4a46ce-04e1-4f80-9210-10417fbb4b0e",
+      "PID_Adder"
+    ],
+    [
+      "9a5a2520-f301-4712-8e63-48d773e1ce2f",
+      "PWM_Generator"
+    ],
+    [
+      "24339d32-46b2-4c7f-9399-3100ee543c78",
+      "Power_Conmutation"
+    ],
+    [
+      "ff7a27c7-7486-47ef-89c9-6f721b0dcb8d",
+      "Buck_Converter"
+    ],
+    [
+      "8f565828-e198-4a6a-b5bf-86ebe82a84d1",
+      "Bipolar_Sensing_Channel"
+    ],
+    [
+      "039f344c-3ada-4f28-bc11-ee3d86f318af",
+      "Bipolar_Sensing_Channel1"
+    ],
+    [
+      "35b464a3-805f-4953-80ad-2ff6547916c4",
+      "Bipolar_Sensing_Channel2"
+    ],
+    [
+      "9562b214-b93d-4845-aa7c-a2a31b71caa7",
+      "Unipolar_Sensing_Channel"
+    ],
+    [
+      "1c13dfbe-02a5-47b2-b674-6db6443f6e33",
+      "Unipolar_Curr_Sensing_Channel"
     ]
   ],
   "text_variables": {},
