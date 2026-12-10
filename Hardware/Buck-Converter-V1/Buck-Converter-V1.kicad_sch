@@ -3810,7 +3810,7 @@
 	)
 	(symbol
 		(lib_id "MCU_ST_STM32G4:STM32G474RBTx")
-		(at -39.37 175.26 0)
+		(at -27.94 92.71 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3821,7 +3821,7 @@
 		(fields_autoplaced yes)
 		(uuid "d6e67d37-1d08-488d-9259-c45d0f6bfdee")
 		(property "Reference" "U31"
-			(at -34.6867 223.52 0)
+			(at -23.2567 140.97 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3832,7 +3832,7 @@
 			)
 		)
 		(property "Value" "STM32G474RBTx"
-			(at -34.6867 226.06 0)
+			(at -23.2567 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3843,7 +3843,7 @@
 			)
 		)
 		(property "Footprint" "Package_QFP:LQFP-64_10x10mm_P0.5mm"
-			(at -54.61 220.98 0)
+			(at -43.18 138.43 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3855,7 +3855,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.st.com/resource/en/datasheet/stm32g474rb.pdf"
-			(at -39.37 175.26 0)
+			(at -27.94 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3866,7 +3866,7 @@
 			)
 		)
 		(property "Description" "STMicroelectronics Arm Cortex-M4 MCU, 128KB flash, 128KB RAM, 170 MHz, 1.71-3.6V, 52 GPIO, LQFP64"
-			(at -39.37 175.26 0)
+			(at -27.94 92.71 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
