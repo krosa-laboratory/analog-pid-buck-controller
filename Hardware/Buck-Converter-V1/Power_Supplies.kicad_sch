@@ -4,6 +4,14 @@
 	(generator_version "10.0")
 	(uuid "94225a16-c009-4da6-af74-ebfa1a67a092")
 	(paper "A4")
+	(title_block
+		(title "Pure Analog Control Computer & Power Stage")
+		(date "2026-12-13")
+		(rev "1.0.0")
+		(company "Kevin Rosa")
+		(comment 1 "krosa-laboratory")
+		(comment 2 "https://github.com/krosa-laboratory/analog-pid-buck-controller")
+	)
 	(lib_symbols
 		(symbol "Connector:Screw_Terminal_01x02"
 			(pin_names
@@ -779,6 +787,12 @@
 		(uuid "12ec4362-55e6-4f3e-857f-e0cc1d77f3e6")
 	)
 	(junction
+		(at 231.14 110.49)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "14213af8-11ca-4133-98ad-0e894664b0b2")
+	)
+	(junction
 		(at 57.15 93.98)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -832,6 +846,12 @@
 		(color 0 0 0 0)
 		(uuid "f463c230-d5a4-464f-b7a1-7d1f3234215e")
 	)
+	(junction
+		(at 110.49 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "fd6894ac-32d6-4f7b-b0f2-f6ae3a5c381b")
+	)
 	(wire
 		(pts
 			(xy 215.9 114.3) (xy 209.55 114.3)
@@ -841,6 +861,26 @@
 			(type default)
 		)
 		(uuid "0125a8e3-bf7b-4f50-90ef-e30019b89f37")
+	)
+	(wire
+		(pts
+			(xy 110.49 95.25) (xy 114.3 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a2d34cb-35a3-46e1-aac3-920a76a9ee78")
+	)
+	(wire
+		(pts
+			(xy 114.3 83.82) (xy 110.49 83.82)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "11199c9a-cb11-4ed2-b4ca-df7460669347")
 	)
 	(wire
 		(pts
@@ -864,7 +904,7 @@
 	)
 	(wire
 		(pts
-			(xy 107.95 95.25) (xy 114.3 95.25)
+			(xy 107.95 95.25) (xy 110.49 95.25)
 		)
 		(stroke
 			(width 0)
@@ -994,6 +1034,16 @@
 	)
 	(wire
 		(pts
+			(xy 107.95 104.14) (xy 114.3 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "527343d5-2272-4057-a11b-271798c14c29")
+	)
+	(wire
+		(pts
 			(xy 198.12 81.28) (xy 233.68 81.28)
 		)
 		(stroke
@@ -1001,6 +1051,16 @@
 			(type default)
 		)
 		(uuid "55da74f8-fddb-46a0-bb60-470edd5ee213")
+	)
+	(wire
+		(pts
+			(xy 110.49 83.82) (xy 110.49 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5da985fa-d0d1-4ec5-af48-343957e22e74")
 	)
 	(wire
 		(pts
@@ -1021,6 +1081,16 @@
 			(type default)
 		)
 		(uuid "68d8b629-cf48-46e8-b88e-bbaf5ad18eb7")
+	)
+	(wire
+		(pts
+			(xy 231.14 116.84) (xy 231.14 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "6f52836d-a93a-43cb-af2a-1dfdd5f22e46")
 	)
 	(wire
 		(pts
@@ -1084,6 +1154,16 @@
 	)
 	(wire
 		(pts
+			(xy 260.35 120.65) (xy 266.7 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8fd8fd8e-a636-4781-9679-01732cb94acb")
+	)
+	(wire
+		(pts
 			(xy 209.55 95.25) (xy 209.55 114.3)
 		)
 		(stroke
@@ -1114,6 +1194,16 @@
 	)
 	(wire
 		(pts
+			(xy 247.65 116.84) (xy 231.14 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9896d589-3267-4241-80b7-6f0ffce2feb6")
+	)
+	(wire
+		(pts
 			(xy 146.05 114.3) (xy 146.05 133.35)
 		)
 		(stroke
@@ -1124,7 +1214,7 @@
 	)
 	(wire
 		(pts
-			(xy 228.6 110.49) (xy 241.3 110.49)
+			(xy 228.6 110.49) (xy 231.14 110.49)
 		)
 		(stroke
 			(width 0)
@@ -1201,6 +1291,16 @@
 			(type default)
 		)
 		(uuid "ba6b6f75-ea24-4925-a8b5-b6de937f8015")
+	)
+	(wire
+		(pts
+			(xy 231.14 110.49) (xy 241.3 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c368dccc-52d3-47b3-92fe-ad0298da9fba")
 	)
 	(wire
 		(pts
@@ -1362,7 +1462,7 @@
 		)
 		(uuid "99b9429f-fd9b-41d2-becd-928c310a6a1d")
 	)
-	(label "+3.3V_ref"
+	(label "+3V_ref"
 		(at 241.3 66.04 180)
 		(effects
 			(font
@@ -1433,6 +1533,17 @@
 		)
 		(uuid "0d93c548-910c-480c-83fb-631a9cbc0740")
 	)
+	(hierarchical_label "V_SENSE"
+		(shape output)
+		(at 114.3 104.14 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "27a290b2-a960-48cc-8bda-07d97d139f78")
+	)
 	(hierarchical_label "+18V"
 		(shape output)
 		(at 177.8 83.82 0)
@@ -1454,6 +1565,17 @@
 			(justify left)
 		)
 		(uuid "685e8440-bab0-4294-9025-0a2a1477d616")
+	)
+	(hierarchical_label "+3.3V"
+		(shape output)
+		(at 266.7 120.65 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "774cb1a1-0029-487f-a34c-7fdc2cac3741")
 	)
 	(hierarchical_label "-18V"
 		(shape output)
@@ -1477,6 +1599,17 @@
 		)
 		(uuid "b21553e2-2078-46e4-88fb-9ad6a3edc1b0")
 	)
+	(hierarchical_label "24V_Prot"
+		(shape output)
+		(at 114.3 83.82 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "b4154f79-8fac-41bb-b8f3-96866ae6011f")
+	)
 	(hierarchical_label "+15V"
 		(shape output)
 		(at 203.2 83.82 0)
@@ -1499,7 +1632,7 @@
 		)
 		(uuid "e0d99e4a-de47-4353-8359-09afae560c6b")
 	)
-	(hierarchical_label "+3.3V_ref"
+	(hierarchical_label "+3V_ref"
 		(shape output)
 		(at 241.3 66.04 0)
 		(effects
@@ -1565,7 +1698,7 @@
 				)
 			)
 		)
-		(property "Value" "2.5A"
+		(property "Value" "2A"
 			(at 50.8 90.17 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1599,6 +1732,50 @@
 		)
 		(property "Description" "Fuse"
 			(at 50.8 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C136345"
+			(at 50.8 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 50.8 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 50.8 93.98 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 50.8 93.98 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1768,6 +1945,50 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C474881"
+			(at 39.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 39.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 39.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 39.37 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "27316255-7d47-4cde-bd28-cd70a67c184c")
 		)
@@ -1795,7 +2016,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "bcf9f49e-3b68-4f44-b287-4fedebf2078a")
-		(property "Reference" "#PWR0159"
+		(property "Reference" "#PWR065"
 			(at 57.15 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -1855,7 +2076,7 @@
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/03f26120-ba90-47f2-927d-9f9a06494d90"
-					(reference "#PWR0159")
+					(reference "#PWR065")
 					(unit 1)
 				)
 			)
@@ -1873,7 +2094,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f52413a4-5f07-4817-a235-7acc1b6c35bf")
-		(property "Reference" "D14"
+		(property "Reference" "D10"
 			(at 59.69 102.8699 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1991,18 +2212,6 @@
 				(justify bottom)
 			)
 		)
-		(property "Package" "DO-214AA-214 Littelfuse Inc."
-			(at 57.15 104.14 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify bottom)
-			)
-		)
 		(property "SOURCE_URL" "https://www.snapeda.com/parts/SMBJ%2028CA/Littelfuse/view-part/"
 			(at 57.15 104.14 0)
 			(hide yes)
@@ -2027,6 +2236,50 @@
 				(justify bottom)
 			)
 		)
+		(property "JLCPCB Part" "C78417"
+			(at 57.15 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 57.15 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 57.15 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 57.15 104.14 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2e5b5529-d166-4866-95aa-b5cbfcc2e602")
 		)
@@ -2036,7 +2289,7 @@
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/03f26120-ba90-47f2-927d-9f9a06494d90"
-					(reference "D14")
+					(reference "D10")
 					(unit 1)
 				)
 			)
@@ -2110,9 +2363,9 @@
 				(justify left)
 			)
 		)
-		(pin "3.3V_REF" output
+		(pin "3V_REF" output
 			(at 228.6 66.04 0)
-			(uuid "c7d54da0-8a2c-4619-b96e-6a65ff7dbbe4")
+			(uuid "9f5199cc-2098-4392-80f8-894d075fb567")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -2405,6 +2658,16 @@
 				(justify right)
 			)
 		)
+		(pin "V_SENSE" output
+			(at 107.95 104.14 0)
+			(uuid "649ade11-36b3-433a-91fd-a028a8914fce")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/03f26120-ba90-47f2-927d-9f9a06494d90"
@@ -2607,6 +2870,72 @@
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/03f26120-ba90-47f2-927d-9f9a06494d90"
 					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 247.65 114.3)
+		(size 12.7 12.7)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "df283e95-c393-4e69-8b4d-c848af08be33")
+		(property "Sheetname" "+3.3V_Regulator"
+			(at 245.618 113.284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "+3.3V_Regulator.kicad_sch"
+			(at 247.65 127.5846 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+3.3V" output
+			(at 260.35 120.65 0)
+			(uuid "95d53de3-7ad5-4798-80a9-070e422471de")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+5V_in" input
+			(at 247.65 116.84 180)
+			(uuid "5c22409b-1523-4013-ac0a-d94e9275aa12")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Buck-Converter-V1"
+				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/03f26120-ba90-47f2-927d-9f9a06494d90"
+					(page "30")
 				)
 			)
 		)
