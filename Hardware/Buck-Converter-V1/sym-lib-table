@@ -13,4 +13,7 @@
 	(lib (name "ADUM3160BRWZ-RL") (type "KiCad") (uri "${KIPRJMOD}/Components/ADUM3160/ADUM3160BRWZ-RL.kicad_sym") (options "") (descr ""))
 	(lib (name "SMBJ6.0A") (type "KiCad") (uri "${KIPRJMOD}/Components/SMBJ6.0A/SMBJ6.0A.kicad_sym") (options "") (descr ""))
 	(lib (name "SMBJ28CA") (type "KiCad") (uri "${KIPRJMOD}/Components/SMBJ28CA/SMBJ28CA.kicad_sym") (options "") (descr ""))
+	(lib (name "OPA2188AID") (type "KiCad") (uri "${KIPRJMOD}/Components/OPA2188/OPA2188AID.kicad_sym") (options "") (descr ""))
+	(lib (name "IRFP250N") (type "KiCad") (uri "${KIPRJMOD}/Components/IRFP250N/IRFP250N.kicad_sym") (options "") (descr ""))
+	(lib (name "ADP151AUJZ-1.8-R7") (type "KiCad") (uri "${KIPRJMOD}/Components/ADP151AUJZ/ADP151AUJZ-1.8-R7.kicad_sym") (options "") (descr ""))
 )
