@@ -4,6 +4,14 @@
 	(generator_version "10.0")
 	(uuid "65c79fdb-9e5e-419d-9d29-59701500ca6e")
 	(paper "A4")
+	(title_block
+		(title "Pure Analog Control Computer & Power Stage")
+		(date "2026-12-13")
+		(rev "1.0.0")
+		(company "Kevin Rosa")
+		(comment 1 "krosa-laboratory")
+		(comment 2 "https://github.com/krosa-laboratory/analog-pid-buck-controller")
+	)
 	(lib_symbols
 		(symbol "AD795JRZ:AD795JRZ"
 			(pin_names
@@ -1705,7 +1713,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "0b987f97-c9ed-45d9-8723-f63967f1da92")
-		(property "Reference" "#PWR080"
+		(property "Reference" "#PWR081"
 			(at 114.3 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -1765,7 +1773,7 @@
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/518f2e50-bc47-48ea-99d6-a4d7d069e92b"
-					(reference "#PWR080")
+					(reference "#PWR081")
 					(unit 1)
 				)
 			)
@@ -1783,7 +1791,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "1fa7b47e-d138-4b5f-9220-f0e60efaf43d")
-		(property "Reference" "#PWR081"
+		(property "Reference" "#PWR082"
 			(at 118.11 74.93 0)
 			(hide yes)
 			(show_name no)
@@ -1843,7 +1851,7 @@
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/518f2e50-bc47-48ea-99d6-a4d7d069e92b"
-					(reference "#PWR081")
+					(reference "#PWR082")
 					(unit 1)
 				)
 			)
@@ -1905,6 +1913,50 @@
 		)
 		(property "Description" "Resistor"
 			(at 95.25 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C2960681"
+			(at 95.25 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 95.25 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 95.25 101.6 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 95.25 101.6 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1984,6 +2036,50 @@
 			)
 		)
 		(property "Description" ""
+			(at 120.65 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "NoStock"
+			(at 120.65 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 120.65 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 120.65 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
 			(at 120.65 55.88 0)
 			(hide yes)
 			(show_name no)
@@ -2086,6 +2182,50 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C389113"
+			(at 146.05 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 146.05 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 146.05 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 146.05 82.55 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "c355a775-e272-47e3-b74a-c7bcc0e03464")
 		)
@@ -2113,7 +2253,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "49f18d8a-fb6c-4577-8f58-8818753147ad")
-		(property "Reference" "#PWR082"
+		(property "Reference" "#PWR083"
 			(at 184.15 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -2173,7 +2313,7 @@
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/518f2e50-bc47-48ea-99d6-a4d7d069e92b"
-					(reference "#PWR082")
+					(reference "#PWR083")
 					(unit 1)
 				)
 			)
@@ -2191,7 +2331,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "66def8cb-9894-44c5-be1a-9cb1101c8f58")
-		(property "Reference" "#PWR077"
+		(property "Reference" "#PWR078"
 			(at 73.66 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -2251,7 +2391,7 @@
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/518f2e50-bc47-48ea-99d6-a4d7d069e92b"
-					(reference "#PWR077")
+					(reference "#PWR078")
 					(unit 1)
 				)
 			)
@@ -2269,7 +2409,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "72a3a2c5-8bd4-4884-9bf1-451cc037903d")
-		(property "Reference" "D10"
+		(property "Reference" "D11"
 			(at 186.69 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2280,7 +2420,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at 186.69 104.1399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2291,7 +2431,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-128"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 184.15 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -2346,6 +2486,50 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2099"
+			(at 184.15 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 184.15 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 184.15 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 184.15 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "89474a49-d0b2-420f-9463-2bf9feaae26a")
 		)
@@ -2355,7 +2539,7 @@
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/518f2e50-bc47-48ea-99d6-a4d7d069e92b"
-					(reference "D10")
+					(reference "D11")
 					(unit 1)
 				)
 			)
@@ -2428,6 +2612,50 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C1589"
+			(at 58.42 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 58.42 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 58.42 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 58.42 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "f3af2f5f-1dfc-48d1-89b6-1fbd20697ee7")
 		)
@@ -2455,7 +2683,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "940a29d8-4edb-48c0-9220-dae9df067215")
-		(property "Reference" "#PWR076"
+		(property "Reference" "#PWR077"
 			(at 58.42 121.92 0)
 			(hide yes)
 			(show_name no)
@@ -2515,7 +2743,7 @@
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/518f2e50-bc47-48ea-99d6-a4d7d069e92b"
-					(reference "#PWR076")
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)
@@ -2533,7 +2761,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a466925f-d2f2-4374-9c7c-bf89351d516f")
-		(property "Reference" "#PWR079"
+		(property "Reference" "#PWR080"
 			(at 107.95 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -2593,7 +2821,7 @@
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/518f2e50-bc47-48ea-99d6-a4d7d069e92b"
-					(reference "#PWR079")
+					(reference "#PWR080")
 					(unit 1)
 				)
 			)
@@ -2611,7 +2839,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "a74be344-3b4e-40be-b450-62f2df27b38c")
-		(property "Reference" "#PWR083"
+		(property "Reference" "#PWR084"
 			(at 196.85 119.38 0)
 			(hide yes)
 			(show_name no)
@@ -2671,7 +2899,7 @@
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/518f2e50-bc47-48ea-99d6-a4d7d069e92b"
-					(reference "#PWR083")
+					(reference "#PWR084")
 					(unit 1)
 				)
 			)
@@ -2828,6 +3056,50 @@
 				(justify bottom)
 			)
 		)
+		(property "JLCPCB Part" "C207538"
+			(at 146.05 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 146.05 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 146.05 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 146.05 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "af91d87d-abed-4215-a969-59482363e60c")
 		)
@@ -2916,6 +3188,50 @@
 			)
 		)
 		(property "Description" ""
+			(at 76.2 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "NoStock"
+			(at 76.2 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 76.2 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 76.2 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
 			(at 76.2 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3020,6 +3336,50 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C14663"
+			(at 95.25 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 95.25 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 95.25 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 95.25 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "fd2c4359-cc81-4316-85b3-b0aaa09a0037")
 		)
@@ -3091,6 +3451,50 @@
 		)
 		(property "Description" "Resistor"
 			(at 158.75 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C21190"
+			(at 158.75 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 158.75 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 158.75 69.85 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 158.75 69.85 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3182,6 +3586,50 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C14663"
+			(at 107.95 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 107.95 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 107.95 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 107.95 120.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8e862ea4-fe05-4885-a7ba-ef0c27c58aa4")
 		)
@@ -3209,7 +3657,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "ea074f7d-aac9-466c-9cbb-1cb0e2f2c746")
-		(property "Reference" "#PWR078"
+		(property "Reference" "#PWR079"
 			(at 95.25 132.08 0)
 			(hide yes)
 			(show_name no)
@@ -3269,7 +3717,7 @@
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/518f2e50-bc47-48ea-99d6-a4d7d069e92b"
-					(reference "#PWR078")
+					(reference "#PWR079")
 					(unit 1)
 				)
 			)
@@ -3287,7 +3735,7 @@
 		(dnp no)
 		(fields_autoplaced yes)
 		(uuid "f79c4825-1887-47ed-8b42-76bc1944bae2")
-		(property "Reference" "D11"
+		(property "Reference" "D12"
 			(at 199.39 101.5999 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3298,7 +3746,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "D"
+		(property "Value" "1N4148W"
 			(at 199.39 104.1399 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3309,7 +3757,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Diode_SMD:D_SOD-128"
+		(property "Footprint" "Diode_SMD:D_SOD-123"
 			(at 196.85 102.87 0)
 			(hide yes)
 			(show_name no)
@@ -3364,6 +3812,50 @@
 				)
 			)
 		)
+		(property "JLCPCB Part" "C2099"
+			(at 196.85 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 196.85 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 196.85 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 196.85 102.87 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bedbad94-8abd-4815-b3a7-8d57a91732fd")
 		)
@@ -3373,7 +3865,7 @@
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/518f2e50-bc47-48ea-99d6-a4d7d069e92b"
-					(reference "D11")
+					(reference "D12")
 					(unit 1)
 				)
 			)
