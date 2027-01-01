@@ -17,12 +17,10 @@ Designed in **KiCad 10.0.1** across **31 hierarchical schematic sheets** on a **
 
 ### Layout Partitioning & Board Details
 
-| Functional Partitioning (Top 2D) | PCB 3D Bottom View |
+| Functional Partitioning (Top 2D) | PCB 3D Zoom of the Buck Power Stage |
 | :---: | :---: |
-| ![PCB Top Partitioning](Docs/Assets/pcb_layout_overview.png) | ![PCB 3D Bottom View](Docs/Assets/pcb_3d_bottom.png) |
-| *Functional zones: input protection, ±15 V BPS, 24→5 V Buck, analog PID core, isolated USB/STM32 ATE domain, and electronic load.* | *Backside routing and continuous copper distribution across the 160 × 95 mm board.* |
-
-*(Optional: swap the right slot for a 2D zoom of the Buck power stage around `Q5`/`Q6`, `L6`, `C86`, and `U24`.)*
+| ![PCB Top Partitioning](Docs/Assets/pcb_layout_overview.png) | ![PCB 3D Power Stage](Docs/Assets/pcb_3d_bottom.png) |
+| *Functional zones: input protection, ±15 V BPS, 24→5 V Buck, analog PID core, isolated USB/STM32 ATE domain, and electronic load.* | *Buck power stage around `Q5`/`Q6`, `L6`, `C86`, and `U24`.* |
 
 ---
 
