@@ -1182,6 +1182,12 @@
 		(uuid "0463ac66-bacd-46f3-96f3-48994f8b0d06")
 	)
 	(junction
+		(at 165.1 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "20e639c8-8127-4582-9357-ffc83a698959")
+	)
+	(junction
 		(at 105.41 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1228,6 +1234,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9d18358e-3e20-4edd-9ce8-e53701f723a2")
+	)
+	(junction
+		(at 215.9 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ba4704b7-8896-405e-b50b-2d47b7920176")
 	)
 	(junction
 		(at 101.6 107.95)
@@ -1347,6 +1359,16 @@
 	)
 	(wire
 		(pts
+			(xy 194.31 95.25) (xy 215.9 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "177fe5ea-c1ec-45a2-93a5-336355b5d313")
+	)
+	(wire
+		(pts
 			(xy 203.2 125.73) (xy 207.01 125.73)
 		)
 		(stroke
@@ -1427,6 +1449,16 @@
 	)
 	(wire
 		(pts
+			(xy 215.9 95.25) (xy 215.9 107.95)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4c2e8264-1567-4051-ab52-89ce768613c3")
+	)
+	(wire
+		(pts
 			(xy 110.49 76.2) (xy 116.84 76.2)
 		)
 		(stroke
@@ -1477,7 +1509,7 @@
 	)
 	(wire
 		(pts
-			(xy 215.9 52.07) (xy 215.9 107.95)
+			(xy 215.9 52.07) (xy 215.9 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1837,6 +1869,16 @@
 	)
 	(wire
 		(pts
+			(xy 165.1 95.25) (xy 186.69 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f38d0f20-4ba7-469b-8aa4-d6a678754d13")
+	)
+	(wire
+		(pts
 			(xy 83.82 80.01) (xy 83.82 82.55)
 		)
 		(stroke
@@ -2102,6 +2144,130 @@
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/d13a9c18-d142-47a6-85e3-6b15fd5261cb"
 					(reference "#PWR093")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 190.5 95.25 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "07b01e6f-5fa2-4351-ab66-52556bfa0f03")
+		(property "Reference" "R147"
+			(at 190.5 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.99k"
+			(at 190.5 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 190.5 97.028 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 190.5 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 190.5 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C23046"
+			(at 190.5 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 190.5 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 190.5 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 190.5 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "3b9e30f9-c452-4597-8c76-87c67433752d")
+		)
+		(pin "1"
+			(uuid "f67869c9-338c-4195-91f8-73d718284c52")
+		)
+		(instances
+			(project "Buck-Converter-V1"
+				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/d13a9c18-d142-47a6-85e3-6b15fd5261cb"
+					(reference "R147")
 					(unit 1)
 				)
 			)
@@ -2621,7 +2787,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LT1021:PDIP-8_N"
+		(property "Footprint" "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
 			(at 118.11 123.19 0)
 			(hide yes)
 			(show_name no)
@@ -4068,7 +4234,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "8.06k"
 			(at 146.05 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4111,7 +4277,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" "C21190"
+		(property "JLCPCB Part" "C2960681"
 			(at 146.05 95.25 90)
 			(hide yes)
 			(show_name no)

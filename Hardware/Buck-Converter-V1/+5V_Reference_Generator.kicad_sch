@@ -1197,7 +1197,7 @@
 				)
 			)
 		)
-		(property "Footprint" "LT1021:PDIP-8_N"
+		(property "Footprint" "Package_SO:SO-8_3.9x4.9mm_P1.27mm"
 			(at 118.11 97.79 0)
 			(hide yes)
 			(show_name no)

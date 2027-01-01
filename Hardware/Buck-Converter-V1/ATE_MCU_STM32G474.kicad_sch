@@ -6835,7 +6835,7 @@
 		)
 		(uuid "0b94baf2-ece5-43ff-942a-5f716369740e")
 	)
-	(label "DAC_ATE_LOAD_REF"
+	(label "DAC_ATE_LOAD"
 		(at 175.26 68.58 180)
 		(effects
 			(font
@@ -7025,7 +7025,7 @@
 		)
 		(uuid "80c2c504-d459-4ce2-abb3-e5b20a8bb339")
 	)
-	(label "DAC_VREF_TRIM"
+	(label "DAC_VREF"
 		(at 175.26 66.04 180)
 		(effects
 			(font
@@ -7045,7 +7045,7 @@
 		)
 		(uuid "846ac71b-cabc-448c-95d1-f21b34443ee3")
 	)
-	(label "ADC_LOAD_ISENSE"
+	(label "ADC_LOAD_SENSE"
 		(at 212.09 50.8 0)
 		(effects
 			(font
@@ -7075,7 +7075,7 @@
 		)
 		(uuid "a5de8308-d81e-449e-9adf-e263161edfc5")
 	)
-	(label "DAC_VREF_TRIM"
+	(label "DAC_VREF"
 		(at 212.09 76.2 0)
 		(effects
 			(font
@@ -7085,7 +7085,7 @@
 		)
 		(uuid "ab6972b4-1c90-4290-9304-296049035a58")
 	)
-	(label "DAC_ATE_LOAD_REF"
+	(label "DAC_ATE_LOAD"
 		(at 212.09 101.6 0)
 		(effects
 			(font
@@ -7225,7 +7225,7 @@
 		)
 		(uuid "ea8389fb-58fc-4b25-9ee6-844c0fbbbb61")
 	)
-	(label "ADC_LOAD_ISENSE"
+	(label "ADC_LOAD_SENSE"
 		(at 175.26 63.5 180)
 		(effects
 			(font
@@ -8783,7 +8783,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "1c898b1d-dc63-464f-ae18-974564aa38b1")
-		(property "Reference" "FB2"
+		(property "Reference" "FB1"
 			(at 153.924 33.528 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8891,7 +8891,7 @@
 		(instances
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/f2ce3b2d-0f80-40ef-94b0-05838f096a8e"
-					(reference "FB2")
+					(reference "FB1")
 					(unit 1)
 				)
 			)

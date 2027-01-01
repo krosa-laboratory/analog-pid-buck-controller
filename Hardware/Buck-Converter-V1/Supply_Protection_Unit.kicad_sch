@@ -1882,6 +1882,12 @@
 		(uuid "139a7f3a-6465-4352-a9df-ea784282d96c")
 	)
 	(junction
+		(at 190.5 88.9)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "178154dd-09be-473c-8214-8b7cb6b98cd7")
+	)
+	(junction
 		(at 165.1 76.2)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1898,12 +1904,6 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "3c065837-1c8b-4653-b184-14981300b635")
-	)
-	(junction
-		(at 190.5 88.9)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "537885ef-89c9-48a2-b16d-a3f1a20dbfab")
 	)
 	(junction
 		(at 101.6 50.8)
@@ -1936,12 +1936,6 @@
 		(uuid "7f49cb65-3f78-462b-a53c-7affbd756f88")
 	)
 	(junction
-		(at 190.5 50.8)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "8da0af07-7912-42d0-bbc5-bf5f5957b2e1")
-	)
-	(junction
 		(at 177.8 50.8)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1952,6 +1946,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "c45f6da0-78c6-4f4e-841b-8639b907a5d4")
+	)
+	(junction
+		(at 190.5 50.8)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "d4f401ef-3348-4ca6-bb15-4bdfa4893758")
 	)
 	(junction
 		(at 139.7 69.85)
@@ -1970,6 +1970,16 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "fa459f30-16c8-4a5b-945c-6065e90af21d")
+	)
+	(wire
+		(pts
+			(xy 177.8 50.8) (xy 177.8 86.36)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0119f539-2d71-49e7-a28f-170e506f91c3")
 	)
 	(wire
 		(pts
@@ -2203,7 +2213,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 88.9) (xy 190.5 50.8)
+			(xy 190.5 50.8) (xy 190.5 88.9)
 		)
 		(stroke
 			(width 0)
@@ -2290,16 +2300,6 @@
 			(type default)
 		)
 		(uuid "58c48e10-9206-4c77-9dc9-6ecbccf3b89e")
-	)
-	(wire
-		(pts
-			(xy 177.8 50.8) (xy 177.8 86.36)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5905afa7-5065-40d1-94f8-6998713f3e0b")
 	)
 	(wire
 		(pts
@@ -2513,16 +2513,6 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 50.8) (xy 203.2 50.8)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "a9502dd5-0c74-43e4-9d4c-98cb7debcbc7")
-	)
-	(wire
-		(pts
 			(xy 123.19 76.2) (xy 123.19 95.25)
 		)
 		(stroke
@@ -2690,6 +2680,16 @@
 			(type default)
 		)
 		(uuid "d9200481-9798-4053-9793-e222a89a5eb0")
+	)
+	(wire
+		(pts
+			(xy 190.5 50.8) (xy 203.2 50.8)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "db58a805-941a-4c0d-81da-9d02f9908d80")
 	)
 	(wire
 		(pts
@@ -6059,7 +6059,7 @@
 	)
 	(symbol
 		(lib_id "Diode:SMAJ70A")
-		(at 88.9 64.77 270)
+		(at 88.9 64.77 90)
 		(mirror x)
 		(unit 1)
 		(body_style 1)
@@ -6070,7 +6070,7 @@
 		(dnp no)
 		(uuid "f5d45216-a0d1-4880-ba32-783599956c1e")
 		(property "Reference" "D5"
-			(at 86.36 63.4999 90)
+			(at 91.44 66.0401 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6081,7 +6081,7 @@
 			)
 		)
 		(property "Value" "SMAJ70A"
-			(at 86.36 66.0399 90)
+			(at 91.44 63.5001 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6092,7 +6092,7 @@
 			)
 		)
 		(property "Footprint" "Diode_SMD:D_SMA"
-			(at 83.82 64.77 0)
+			(at 93.98 64.77 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6103,7 +6103,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.littelfuse.com/media?resourcetype=datasheets&itemid=75e32973-b177-4ee3-a0ff-cedaf1abdb93&filename=smaj-datasheet"
-			(at 88.9 66.04 0)
+			(at 88.9 63.5 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

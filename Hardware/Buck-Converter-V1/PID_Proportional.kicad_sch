@@ -1151,6 +1151,12 @@
 		)
 	)
 	(junction
+		(at 165.1 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "08046c9b-2d75-4b16-b3ad-8780a41c9e1b")
+	)
+	(junction
 		(at 105.41 31.75)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -1179,6 +1185,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "ba315f85-8020-4ab8-96f2-82f56cc99cea")
+	)
+	(junction
+		(at 190.5 95.25)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "c7d445f7-f2cb-42ab-a66e-9877ed72d1ae")
 	)
 	(junction
 		(at 190.5 115.57)
@@ -1366,6 +1378,16 @@
 	)
 	(wire
 		(pts
+			(xy 190.5 95.25) (xy 190.5 115.57)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "46925396-1632-441d-9f28-ac1506adcae7")
+	)
+	(wire
+		(pts
 			(xy 125.73 62.23) (xy 127 62.23)
 		)
 		(stroke
@@ -1393,6 +1415,16 @@
 			(type default)
 		)
 		(uuid "5334481f-fd6e-4eab-b195-d71ec23d0b14")
+	)
+	(wire
+		(pts
+			(xy 165.1 95.25) (xy 173.99 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "58f65d1c-98fe-42fc-ad39-47e7b973a385")
 	)
 	(wire
 		(pts
@@ -1446,7 +1478,7 @@
 	)
 	(wire
 		(pts
-			(xy 190.5 52.07) (xy 190.5 115.57)
+			(xy 190.5 52.07) (xy 190.5 95.25)
 		)
 		(stroke
 			(width 0)
@@ -1623,6 +1655,16 @@
 			(type default)
 		)
 		(uuid "b01b70ab-a46d-4307-8ebc-7e1eb50bd706")
+	)
+	(wire
+		(pts
+			(xy 181.61 95.25) (xy 190.5 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b1af0cc1-cff5-4e9b-ab3c-377d05f55c0c")
 	)
 	(wire
 		(pts
@@ -3211,7 +3253,7 @@
 				)
 			)
 		)
-		(property "Value" "1k"
+		(property "Value" "8.06k"
 			(at 146.05 91.44 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3254,7 +3296,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" "C21190"
+		(property "JLCPCB Part" "C2960681"
 			(at 146.05 95.25 90)
 			(hide yes)
 			(show_name no)
@@ -3308,6 +3350,130 @@
 			(project "Buck-Converter-V1"
 				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/3dbd1c0a-29b5-462b-92be-3b353890ae72"
 					(reference "R50")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 177.8 95.25 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "63e4ef81-aa3e-483f-864d-1c61d2262285")
+		(property "Reference" "R148"
+			(at 177.8 88.9 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "4.99k"
+			(at 177.8 91.44 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 177.8 97.028 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 177.8 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor"
+			(at 177.8 95.25 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "JLCPCB Part" "C23046"
+			(at 177.8 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S3.3" ""
+			(at 177.8 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S4.1" ""
+			(at 177.8 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "KLC_S5.1" ""
+			(at 177.8 95.25 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "df051a47-591e-4d8b-92f6-c5c062bc9282")
+		)
+		(pin "1"
+			(uuid "43d091ec-835c-4dd5-8088-78e4721d5a3e")
+		)
+		(instances
+			(project "Buck-Converter-V1"
+				(path "/d61de7b7-dd24-4cac-9e84-a25294a1cf90/3dbd1c0a-29b5-462b-92be-3b353890ae72"
+					(reference "R148")
 					(unit 1)
 				)
 			)

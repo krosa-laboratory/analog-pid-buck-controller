@@ -2394,7 +2394,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "150k"
+		(property "Value" "4.7k"
 			(at 106.68 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2438,7 +2438,7 @@
 				)
 			)
 		)
-		(property "JLCPCB Part" "C22807"
+		(property "JLCPCB Part" "C23162"
 			(at 109.22 107.95 0)
 			(hide yes)
 			(show_name no)
